@@ -1,0 +1,15 @@
+{
+  "candidate_id": "jaPocDami1__g11040.t1",
+  "source": "Google DeepMind AlphaFold Server (AlphaFold 3)",
+  "job_name": "BIO495_Pdam_g11040",
+  "model_seeds": [
+    "1416705632"
+  ],
+  "rank": 0,
+  "ptm": 0.69,
+  "ranking_score": 0.72,
+  "model_has_clash": false,
+  "sequence_sha256": "5dca95d41c129a1abcbe0eda472a82ff78c290a43fe73622d010474103be09a8",
+  "mmcif_sha256": "4034be3cada690857f8d15f24dd03c4d323fffd24bf818832c6fd3aeda21f04a",
+  "archive_sha256": "d0fe23b8bb4bf033ca4dbea00f5fde91f8a78c4f4d9a9206108ace056c535552"
+}

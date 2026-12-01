@@ -1,0 +1,26 @@
+sample_id	species	filtered_reads	simkaniaceae_reads	simkaniaceae_relative_abundance	simkania_labeled_reads
+E7.6.Acr.hyac.1.20150622.T	Acropora hyacinthus	10325	0	0	0
+E7.6.Acr.hyac.3.20150622.T	Acropora hyacinthus	12110	1	8.25763831544e-05	0
+E1.17.Cau.furc.1.20140801.T	Caulastraea furcata	10753	2	0.000185994606156	0
+E7.5.Gal.fasc.1.20150621.T	Galaxea fascicularis	23523	398	0.0169196105939	0
+E7.5.Gal.fasc.1.20150622.T	Galaxea fascicularis	12429	240	0.0193096789766	0
+E1.6.Iso.pali.1.20140803.T	Isopora palifera	17571	0	0	0
+E1.6.Iso.pali.1.20140815.T	Isopora palifera	18382	0	0	0
+E10.Acr.pali.2.20150627.T	Isopora palifera	15582	0	0	0
+E10.Acr.pali.3.20150627.T	Isopora palifera	17324	0	0	0
+E1.10.Poc.dami.1.20140728.T	Pocillopora damicornis	4455	0	0	0
+E1.10.Poc.dami.1.20140731.T	Pocillopora damicornis	12035	2	0.000166181969256	0
+E1.10.Poc.dami.1.20140905.T	Pocillopora damicornis	4424	0	0	0
+E10.10.Poc.dami.1.20150630.T	Pocillopora damicornis	16731	23	0.00137469368239	0
+E10.Poc.dami.1.20150628.T	Pocillopora damicornis	6775	2257	0.333136531365	1
+E10.Poc.dami.2.20150628.T	Pocillopora damicornis	6017	38	0.00631543958783	0
+E7.10.Poc.dami.1.20150621.T	Pocillopora damicornis	1110	0	0	0
+E1.3.Por.cyli.1.20140801.T	Porites cylindrica	18624	0	0	0
+E1.3.Por.cyli.1.20140815.T	Porites cylindrica	13986	0	0	0
+E1.10.Sty.pist.1.20140807.T	Stylophora pistillata	8330	10	0.00120048019208	0
+E1.10.Sty.pist.1.20140815.T	Stylophora pistillata	21694	0	0	0
+E10.10.Sty.pist.1.20150630.T	Stylophora pistillata	2066	6	0.00290416263311	0
+E10.10.Sty.pist.2.20150630.T	Stylophora pistillata	3968	1	0.000252016129032	0
+E10.10.Sty.pist.3.20150630.T	Stylophora pistillata	1251	0	0	0
+E1.2.Tur.reni.1.20140730.T	Turbinaria reniformis	12517	3	0.000239674043301	0
+E1.2.Tur.reni.1.20140814.T	Turbinaria reniformis	16037	13	0.000810625428696	0

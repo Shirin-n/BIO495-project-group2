@@ -73,8 +73,33 @@ The repository includes result summaries, figures and validation records. A full
 | 6 Diversity and composition | Standardized alpha diversity, Bray–Curtis distances, PCoA and depth diagnostics |
 | 7 Association analysis | Primary Spearman and Mantel tests, all planned sensitivities and species influence |
 | 8 Interpretation and verification | Main conclusion, limitations, independent audits and compact results |
+| 9 Exploratory follow-up analyses | Coral protein shortlist, AlphaFold 3 structure comparison, sample-level Simkaniaceae abundances, and published FISH observations |
+
+Section 9 regenerates its own tables and figures in `results/exploratory_followup/` using the NLR and primary-cohort outputs from earlier sections. The FISH schematic cites the published observations it illustrates.
 
 The notebook contains data preparation, cleaning, preprocessing and exploratory figures in one place. It reuses the published OTU table; it does not reprocess raw 16S reads or run QIIME 2. Stage-specific flags such as `association_tests_run: false` describe a preparation stage, not the completion status of the whole workflow.
+
+### Exploratory follow-up outputs
+
+Section 9 compares full-length single-chain AlphaFold 3 predictions for two shortlisted coral NLR candidates. The figure shows the predicted Cα traces, maps accepted HMMER NACHT and LRR intervals onto the sequence, and displays local confidence (Cα pLDDT) and predicted aligned error (PAE). The structural examples were selected after the original analysis and are descriptive. [Abramson et al. (2024)](https://doi.org/10.1038/s41586-024-07487-w)
+
+| Follow-up output | Location |
+| --- | --- |
+| Candidate IDs and HMMER intervals | [Shortlist](results/exploratory_followup/structure_candidate_shortlist.tsv) |
+| Predicted structures with domain annotations | [Structure figure](results/exploratory_followup/predicted_nlr_structures.png) |
+| Domain-level confidence summaries | [Confidence table](results/exploratory_followup/predicted_structure_confidence.tsv) |
+| Rank-0 mmCIF files, metadata, and confidence arrays | [Model files](results/exploratory_followup/structures/) |
+| Sample-level Simkaniaceae reads and abundance | [Sample table](results/exploratory_followup/simkaniaceae_samples.tsv) and [abundance figure](results/exploratory_followup/simkaniaceae_abundance.png) |
+| Published coral FISH observations | [Literature schematic](results/exploratory_followup/fish_literature_schematic.png) |
+
+A notebook rerun regenerates the follow-up figures and tables from the earlier analytical outputs and saved rank-0 models. Local visualization uses the locked `bio495` environment. The model jobs run separately on [AlphaFold Server](https://alphafoldserver.com/). The optional import command reads the server ZIPs in shortlist order.
+
+```bash
+python scripts/analyze_predicted_structures.py --archives \
+  /path/to/fold_bio495_ahy_g6192.zip /path/to/fold_bio495_pdam_g11040.zip
+```
+
+AlphaFold Server predictions and their derivatives are provided under the [AlphaFold Server Output Terms of Use](https://alphafoldserver.com/output-terms). The mmCIF files retain the server coordinates. The compact arrays extract Cα coordinates, Cα pLDDT, and residue-pair PAE, and the project figure adds HMMER domain annotations. See the [distribution notice](results/exploratory_followup/structures/Legally%20Binding%20Terms%20of%20Use.txt) and the [terms included with the model archive](results/exploratory_followup/structures/terms_of_use.md).
 
 ## Environment and dependencies
 

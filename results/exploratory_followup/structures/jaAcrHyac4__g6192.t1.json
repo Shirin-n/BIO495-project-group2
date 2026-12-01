@@ -1,0 +1,15 @@
+{
+  "candidate_id": "jaAcrHyac4__g6192.t1",
+  "source": "Google DeepMind AlphaFold Server (AlphaFold 3)",
+  "job_name": "BIO495_Ahy_g6192",
+  "model_seeds": [
+    "543843001"
+  ],
+  "rank": 0,
+  "ptm": 0.76,
+  "ranking_score": 0.77,
+  "model_has_clash": false,
+  "sequence_sha256": "aa234b1a4432379624dff12e4317d59561d2fe6c2e6665233b51b40cfd1d80fd",
+  "mmcif_sha256": "b4eaa231a0ffc0ec690ac5765b516050cf41315676285070306993105bbd1928",
+  "archive_sha256": "167a82238288c7dab1a18608d6bc443148b91c80dad65e471fc85a1383e706c1"
+}

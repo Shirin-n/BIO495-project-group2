@@ -1,0 +1,3 @@
+candidate_id	species	length	pTM	model_has_clash	whole_chain_median_plddt	nacht_median_plddt	lrr_median_plddt	nacht_within_median_pae_A	lrr_within_median_pae_A	align_nacht_score_lrr_median_pae_A	align_lrr_score_nacht_median_pae_A
+jaAcrHyac4__g6192.t1	Acropora hyacinthus	1009	0.760	False	87.080	87.005	89.650	3.100	4.900	21.500	19.700
+jaPocDami1__g11040.t1	Pocillopora damicornis	973	0.690	False	91.720	92.230	95.850	2.400	3.300	26.400	22.500
